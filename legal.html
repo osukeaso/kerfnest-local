@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Pricing, Terms, Refund &amp; Privacy — KerfNest Local</title>
+  <style>
+    :root { color-scheme: dark; --bg:#0b0d0e; --panel:#101416; --rule:#232b2e; --text:#e9eeef; --soft:#8d9b9e; --accent:#4be3b5; }
+    * { box-sizing:border-box; }
+    body { margin:0; padding:32px 20px; background:var(--bg); color:var(--text); font:15px/1.65 "Segoe UI","Helvetica Neue",Arial,sans-serif; }
+    main { width:min(760px,100%); margin:auto; }
+    header { display:flex; justify-content:space-between; align-items:center; padding-bottom:18px; border-bottom:1px solid var(--rule); margin-bottom:28px; }
+    header a { color:var(--accent); text-decoration:none; font-size:14px; }
+    h1 { margin:0; font-size:22px; letter-spacing:-.02em; }
+    section { margin-bottom:28px; padding-bottom:22px; border-bottom:1px solid var(--rule); }
+    h2 { margin:0 0 10px; font-size:17px; }
+    p, li { color:var(--soft); font-size:14px; }
+    table { width:100%; border-collapse:collapse; margin-top:10px; font-size:14px; }
+    th, td { text-align:left; padding:10px 8px; border-bottom:1px solid var(--rule); }
+    th { color:var(--text); font-weight:600; }
+    td { color:var(--soft); }
+    code { color:var(--accent); font-family:Consolas,"Cascadia Mono",monospace; font-size:13px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>KerfNest Local — Legal &amp; Pricing</h1>
+      <a href="./">← Back to app</a>
+    </header>
+
+    <section id="pricing">
+      <h2>Pricing</h2>
+      <p>Preview, DXF/SVG repair diagnostics, and true-shape nesting are free. Offline Ed25519 license keys unlock DXF (<code>LINE</code>/<code>ARC</code>), SVG, and G-code (<code>.nc</code>) export in both the browser app and Windows x64 CLI.</p>
+      <table>
+        <thead><tr><th>Tier</th><th>Price (USD)</th><th>Duration</th><th>Included</th></tr></thead>
+        <tbody>
+          <tr><td>Single Pass</td><td>$4.00</td><td>One export</td><td>Single export session (tracked locally)</td></tr>
+          <tr><td>Pro</td><td>$19.00</td><td>Monthly (31 days)</td><td>Unlimited offline exports while active</td></tr>
+          <tr><td>Lifetime</td><td>$79.00</td><td>One-time perpetual</td><td>Unlimited offline exports, browser &amp; CLI</td></tr>
+        </tbody>
+      </table>
+      <p>Instant self-serve USDC checkout (Base Mainnet): <a href="https://polar-license-worker.x402-arbitrage-node.workers.dev/buy?product=kerfnest-local" style="color:var(--accent)">polar-license-worker /buy</a>.</p>
+    </section>
+
+    <section id="terms">
+      <h2>Terms of Service</h2>
+      <ul>
+        <li>Software is provided "as is" without warranty of merchantability or fitness for a particular machining operation.</li>
+        <li>Always simulate generated G-code (<code>G02</code>/<code>G03</code>, origin, feed, and laser power) before running on physical hardware.</li>
+        <li>Licenses are verified offline via Ed25519 signature; keep a local backup of your key file. Do not redistribute paid license keys publicly.</li>
+      </ul>
+    </section>
+
+    <section id="refund">
+      <h2>Refund Policy</h2>
+      <p><strong>Card / Merchant of Record orders (Paddle / Polar):</strong> Refunds are available within <strong>14 days of purchase</strong> if requested through the order receipt link or via our support contact below, in accordance with applicable consumer laws and Paddle Buyer Terms.</p>
+      <p><strong>Direct on-chain cryptocurrency orders (Base Mainnet USDC):</strong> On-chain transfers are final and irreversible. Please verify your DXF/SVG files in the free preview before sending USDC.</p>
+    </section>
+
+    <section id="privacy">
+      <h2>Privacy Policy</h2>
+      <p><strong>Zero upload:</strong> All DXF, SVG, and remnant photo processing runs locally in your browser (<code>CSP connect-src 'none'</code>) or locally in the Windows CLI. Drawings never leave your device.</p>
+      <p>We do not set tracking cookies, run third-party analytics, or sell personal data. When purchasing via a payment processor (Paddle / Polar), billing information is processed solely by that processor under their privacy policy.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Operator: <code>osuke</code> (<code>osukeaso@users.noreply.github.com</code>)<br>
+      Issues &amp; support: <a href="https://github.com/osukeaso/kerfnest-local/issues" style="color:var(--accent)">github.com/osukeaso/kerfnest-local/issues</a></p>
+    </section>
+  </main>
+</body>
+</html>
