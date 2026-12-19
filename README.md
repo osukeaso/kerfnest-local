@@ -2,7 +2,8 @@
 
 Local DXF/SVG repair, kerf compensation, true-shape nesting, and G02/G03 arc recovery. Runs in a single standalone HTML file (Rust/Wasm, `CSP connect-src 'none'`) or as a Windows x64 CLI. Zero bytes leave your machine.
 
-- **Live browser app (no upload):** https://osukeaso.github.io/kerfnest-local/
+- **Live browser app (no upload):** https://kerfnest-local.pages.dev/ (mirror: https://osukeaso.github.io/kerfnest-local/)
+- **Instant offline license (Base USDC):** https://polar-license-worker.x402-arbitrage-node.workers.dev/buy?product=kerfnest-local
 - **Downloads (`v1.0.0`):** https://github.com/osukeaso/kerfnest-local/releases/tag/v1.0.0 (`KerfNest-Windows-x64.zip`, `KerfNest-Pages.zip`)
 
 ![KerfNest Local preview](preview.png)
